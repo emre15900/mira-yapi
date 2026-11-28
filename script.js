@@ -76,7 +76,7 @@
 
     const setPos = (percent) => {
       const pos = clamp(percent, 0, 100);
-      after.style.clipPath = `inset(0 ${100 - pos}% 0 0)`;
+      after.style.clipPath = `inset(0 0 0 ${pos}%)`;
       handle.style.left = `${pos}%`;
       if (knob) knob.setAttribute("aria-valuenow", String(Math.round(pos)));
     };

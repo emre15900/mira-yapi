@@ -1,343 +1,796 @@
 <!doctype html>
 <html lang="tr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171916">
-  <meta name="description" content="MİR YAPI İNŞAAT — Sağlam temeller, zamansız tasarım ve güven veren yaşam alanları.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="MİR YAPI İNŞAAT | Sağlam Temeller, Güçlü Yarınlar">
-  <meta property="og:description" content="Geleceğin yaşam alanlarını özenle inşa ediyoruz.">
-  <meta property="og:image" content="assets/photos/bina-2.jpg">
-  <title>MİR YAPI İNŞAAT | Sağlam Temeller, Güçlü Yarınlar</title>
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script>
-    document.documentElement.classList.add('js');
-  </script>
-</head>
-<body>
-  <div class="page-loader" aria-hidden="true">
-    <div class="loader-brand">
-      <img src="assets/logo-mark.png" alt="" width="42" height="42">
-      <span>MİR YAPI <small>İNŞAAT</small></span>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#171916" />
+    <meta
+      name="description"
+      content="MİR YAPI İNŞAAT — Sağlam temeller, zamansız tasarım ve güven veren yaşam alanları."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="MİR YAPI İNŞAAT | Sağlam Temeller, Güçlü Yarınlar"
+    />
+    <meta
+      property="og:description"
+      content="Geleceğin yaşam alanlarını özenle inşa ediyoruz."
+    />
+    <meta property="og:image" content="assets/og-image.jpg" />
+    <title>MİR YAPI İNŞAAT | Sağlam Temeller, Güçlü Yarınlar</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <div class="loader-brand">
+        <img src="assets/logo-mark.png" alt="" width="42" height="42" />
+        <span>MİR YAPI <small>İNŞAAT</small></span>
+      </div>
+      <div class="loader-track"><span></span></div>
     </div>
-    <div class="loader-track"><span></span></div>
-  </div>
 
-  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
-  <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Mir Yapı İnşaat ana sayfa">
-      <img class="brand-mark" src="assets/logo-mark.png" alt="" width="58" height="58">
-      <span class="brand-copy"><strong>MİR YAPI</strong><small>İNŞAAT</small></span>
-    </a>
-
-    <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="main-nav">
-      <span></span><span></span>
-    </button>
-
-    <nav class="main-nav" id="main-nav" aria-label="Ana menü">
-      <a href="#top">Ana Sayfa</a>
-      <a href="#hakkimizda">Hakkımızda</a>
-      <a href="#hizmetler">Hizmetlerimiz</a>
-      <a href="#projeler">Projelerimiz</a>
-      <a href="#donusum">Dönüşümler</a>
-      <a href="#iletisim">İletişim</a>
-      <a href="#iletisim" class="nav-cta">Bize Ulaşın <span>→</span></a>
-    </nav>
-  </header>
-
-  <div class="nav-backdrop" aria-hidden="true"></div>
-
-  <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-slides" aria-hidden="true">
-        <div class="hero-slide is-active" style="background-image:url('assets/photos/bina-2.jpg')"></div>
-        <div class="hero-slide" style="background-image:url('assets/photos/bina-1.jpg')"></div>
-        <div class="hero-slide" style="background-image:url('assets/photos/ev-1.jpg')"></div>
-        <div class="hero-slide" style="background-image:url('assets/photos/hero-1.jpg')"></div>
+    <header class="site-header" id="top">
+      <div style="padding: 1rem">
+        <a href="#top" aria-label="Mir Yapı İnşaat ana sayfa">
+          <img
+            class="brand-mark"
+            src="assets/logo-full.png"
+            alt="Mir Yapı İnşaat"
+            style="
+              height: auto;
+              width: 100px;
+              max-width: 100%;
+              display: block;
+              margin: 0 auto;
+            "
+          />
+        </a>
       </div>
-      <div class="hero-shade"></div>
 
-      <div class="hero-content container">
-        <div class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> GÜVENLE YÜKSELEN YARINLAR</div>
-        <h1 id="hero-title">Sağlam Temeller.<br><em>Modern Yaşamlar.</em></h1>
-        <p class="hero-lead">Mir Yapı İnşaat olarak, modern mimari anlayışımız ve kaliteli işçiliğimizle geleceğe değer katıyoruz.</p>
-        <div class="hero-actions">
-          <a class="button button-gold" href="#projeler">Projelerimizi Keşfedin <span class="button-arrow">→</span></a>
-          <a class="play-link" href="#projeler"><span class="play-circle" aria-hidden="true">▶</span> Tanıtım Filmi</a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Menüyü aç"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Ana menü">
+        <a href="#top">Ana Sayfa</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#hizmetler">Hizmetlerimiz</a>
+        <a href="#projeler">Projelerimiz</a>
+        <a href="#donusum">Dönüşümler</a>
+        <a href="#iletisim">İletişim</a>
+        <a href="#iletisim" class="nav-cta">Bize Ulaşın <span>→</span></a>
+      </nav>
+    </header>
+
+    <div class="nav-backdrop" aria-hidden="true"></div>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-slides" aria-hidden="true">
+          <div
+            class="hero-slide is-active"
+            style="
+              background-image: url(&quot;assets/photos/apt-after-dusk.jpg&quot;);
+            "
+          ></div>
+          <div
+            class="hero-slide"
+            style="
+              background-image: url(&quot;assets/photos/villa-after-dusk.jpg&quot;);
+            "
+          ></div>
+          <div
+            class="hero-slide"
+            style="
+              background-image: url(&quot;assets/photos/apt-before-dusk.jpg&quot;);
+            "
+          ></div>
+          <div
+            class="hero-slide"
+            style="
+              background-image: url(&quot;assets/photos/villa-after-day.jpg&quot;);
+            "
+          ></div>
         </div>
-      </div>
+        <div class="hero-shade"></div>
 
-      <div class="hero-pager" aria-label="Proje görselleri">
-        <span id="slide-current">01</span>
-        <i></i>
-        <span>04</span>
-        <div class="hero-dots">
-          <button class="hero-dot is-active" type="button" aria-label="1. görsel"></button>
-          <button class="hero-dot" type="button" aria-label="2. görsel"></button>
-          <button class="hero-dot" type="button" aria-label="3. görsel"></button>
-          <button class="hero-dot" type="button" aria-label="4. görsel"></button>
-        </div>
-      </div>
-
-      <div class="hero-features">
-        <article>
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5 28 16 16 28.5 4 16 16 3.5Z"/></svg>
-          <div><strong>Kaliteli Yapılar</strong><span>Uzun Ömürlü Yatırımlar</span></div>
-        </article>
-        <article>
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 26.5 8.2v8.4c0 6.2-4.1 10.4-10.5 12.4C9.6 27 5.5 22.8 5.5 16.6V8.2L16 4Z"/><path d="m11.5 16.2 3 3 6.2-6.4"/></svg>
-          <div><strong>Güvenilir Hizmet</strong><span>Her Adımda Yanınızdayız</span></div>
-        </article>
-        <article>
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 15.5h20v3.2c0 4.6-4.2 7.3-10 7.3s-10-2.7-10-7.3v-3.2Z"/><path d="M9 15.5V13a7 7 0 0 1 14 0v2.5"/><path d="M16 18.2v4.2"/></svg>
-          <div><strong>Profesyonel Ekip</strong><span>Deneyimli Kadromuz</span></div>
-        </article>
-        <article>
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11.2 17.2 7.4 13.6a3.1 3.1 0 0 1 4.4-4.4l2.2 2.2"/><path d="m20.8 14.8 3.8 3.6a3.1 3.1 0 0 1-4.4 4.4l-2.2-2.2"/><path d="M13.6 15.6c1.2-2.4 3.2-4.2 6.6-4.6 2.2-.2 4.2.6 5.6 2.2"/><path d="M18.4 16.4c-1.2 2.4-3.2 4.2-6.6 4.6-2.2.2-4.2-.6-5.6-2.2"/></svg>
-          <div><strong>Zamanında Teslim</strong><span>Sözümüzün Arkasındayız</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="about section-pad" id="hakkimizda">
-      <div class="container about-grid">
-        <div class="section-kicker reveal">
-          <span class="kicker-number">01 /</span>
-          <span>HAKKIMIZDA</span>
-        </div>
-        <div class="about-main">
-          <div class="section-heading reveal">
-            <p class="overline">BİZİ BİZ YAPAN DEĞERLER</p>
-            <h2>Bir yapıdan daha fazlası.<br><em>Bir yaşam fikri.</em></h2>
+        <div class="hero-content container">
+          <div class="eyebrow hero-eyebrow">
+            <span class="eyebrow-line"></span> GÜVENLE YÜKSELEN YARINLAR
           </div>
-          <div class="about-bottom">
-            <p class="about-copy reveal">MİR YAPI İNŞAAT olarak her projeye yalnızca bir yapı ortaya koymak için değil, insanların güvenle yaşayacağı ve geleceğe değer katacak alanlar oluşturmak için yaklaşıyoruz. Planlamadan uygulamaya, her aşamada kaliteyi, işçiliği ve detaylara gösterilen özeni ön planda tutuyoruz.</p>
-            <div class="about-stamp reveal" aria-label="Güvenle inşa ediyoruz">
-              <svg viewBox="0 0 120 120" aria-hidden="true">
-                <defs><path id="stamp-circle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs>
-                <text><textPath href="#stamp-circle">MİR YAPI İNŞAAT • GÜVENLE İNŞA EDİYORUZ • </textPath></text>
-              </svg>
-              <span>MY</span>
-            </div>
+          <h1 id="hero-title">
+            Sağlam Temeller.<br /><em>Modern Yaşamlar.</em>
+          </h1>
+          <p class="hero-lead">
+            Mir Yapı İnşaat olarak, modern mimari anlayışımız ve kaliteli
+            işçiliğimizle geleceğe değer katıyoruz.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#projeler"
+              >Projelerimizi Keşfedin <span class="button-arrow">→</span></a
+            >
+            <a class="play-link" href="#projeler"
+              ><span class="play-circle" aria-hidden="true">▶</span> Projelerimizi Görün
+              </a
+            >
           </div>
         </div>
-      </div>
-    </section>
 
-    <section class="services section-pad" id="hizmetler">
-      <div class="container">
-        <div class="section-topline reveal">
-          <div class="section-kicker"><span class="kicker-number">02 /</span><span>HİZMETLERİMİZ</span></div>
-          <p class="overline">FİKİRDEN GERÇEĞE, HER AŞAMADA</p>
-        </div>
-        <div class="services-heading reveal">
-          <h2>Doğru planlama.<br><em>Güçlü uygulama.</em></h2>
-          <p>İhtiyaca uygun çözümleri, teknik uzmanlık ve özenli işçilikle hayata geçiriyoruz.</p>
+        <div class="hero-pager" aria-label="Proje görselleri">
+          <span id="slide-current">01</span>
+          <i></i>
+          <span>04</span>
+          <div class="hero-dots">
+            <button
+              class="hero-dot is-active"
+              type="button"
+              aria-label="1. görsel"
+            ></button>
+            <button
+              class="hero-dot"
+              type="button"
+              aria-label="2. görsel"
+            ></button>
+            <button
+              class="hero-dot"
+              type="button"
+              aria-label="3. görsel"
+            ></button>
+            <button
+              class="hero-dot"
+              type="button"
+              aria-label="4. görsel"
+            ></button>
+          </div>
         </div>
 
-        <div class="service-grid">
-          <article class="service-card service-card-photo reveal">
-            <div class="service-card-top"><span>01</span><span class="service-icon">↗</span></div>
-            <div class="service-art art-plan" role="img" aria-label="Modern konut cephesi"></div>
-            <h3>Proje & Planlama</h3>
-            <p>İhtiyaçları doğru analiz eden, işlevsellik ve estetiği bir araya getiren proje süreçleri.</p>
+        <div class="hero-features">
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 3.5 28 16 16 28.5 4 16 16 3.5Z" />
+            </svg>
+            <div>
+              <strong>Kaliteli Yapılar</strong
+              ><span>Uzun Ömürlü Yatırımlar</span>
+            </div>
           </article>
-
-          <article class="service-card service-card-photo reveal">
-            <div class="service-card-top"><span>02</span><span class="service-icon">↗</span></div>
-            <div class="service-art art-build" role="img" aria-label="Betonarme uygulama"></div>
-            <h3>İnşaat & Taahhüt</h3>
-            <p>İş programına, teknik gerekliliklere ve kalite standartlarına bağlı yapım uygulamaları.</p>
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                d="M16 4 26.5 8.2v8.4c0 6.2-4.1 10.4-10.5 12.4C9.6 27 5.5 22.8 5.5 16.6V8.2L16 4Z"
+              />
+              <path d="m11.5 16.2 3 3 6.2-6.4" />
+            </svg>
+            <div>
+              <strong>Güvenilir Hizmet</strong
+              ><span>Her Adımda Yanınızdayız</span>
+            </div>
           </article>
-
-          <article class="service-card service-card-photo reveal">
-            <div class="service-card-top"><span>03</span><span class="service-icon">↗</span></div>
-            <div class="service-art art-renew" role="img" aria-label="Yenilenmiş yaşam alanı"></div>
-            <h3>Tadilat & Yenileme</h3>
-            <p>Mevcut alanlara yeni bir soluk kazandıran, detay odaklı yenileme ve iyileştirme çalışmaları.</p>
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                d="M6 15.5h20v3.2c0 4.6-4.2 7.3-10 7.3s-10-2.7-10-7.3v-3.2Z"
+              />
+              <path d="M9 15.5V13a7 7 0 0 1 14 0v2.5" />
+              <path d="M16 18.2v4.2" />
+            </svg>
+            <div>
+              <strong>Profesyonel Ekip</strong><span>Deneyimli Kadromuz</span>
+            </div>
+          </article>
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M11.2 17.2 7.4 13.6a3.1 3.1 0 0 1 4.4-4.4l2.2 2.2" />
+              <path d="m20.8 14.8 3.8 3.6a3.1 3.1 0 0 1-4.4 4.4l-2.2-2.2" />
+              <path
+                d="M13.6 15.6c1.2-2.4 3.2-4.2 6.6-4.6 2.2-.2 4.2.6 5.6 2.2"
+              />
+              <path
+                d="M18.4 16.4c-1.2 2.4-3.2 4.2-6.6 4.6-2.2.2-4.2-.6-5.6-2.2"
+              />
+            </svg>
+            <div>
+              <strong>Zamanında Teslim</strong
+              ><span>Sözümüzün Arkasındayız</span>
+            </div>
           </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="projects section-pad" id="projeler">
-      <div class="container">
-        <div class="section-topline reveal">
-          <div class="section-kicker"><span class="kicker-number">03 /</span><span>PROJELERİMİZ</span></div>
-          <p class="overline">HAYATA DEĞER KATAN İMZALAR</p>
-        </div>
-        <div class="projects-heading reveal">
-          <h2>Bugünün hayalleri.<br><em>Yarının yapıları.</em></h2>
-          <p>Modern konutlardan anahtar teslimi yaşam alanlarına kadar, her projede aynı özeni ve sağlamlık anlayışını taşıyoruz.</p>
-        </div>
-        <div class="project-grid">
-          <article class="project-card project-card-one reveal"><div><span>KONUT PROJESİ</span><h3>Modern yaşam alanları</h3><p>Estetik cepheler, ferah planlar ve güvenli yaşam.</p></div></article>
-          <article class="project-card project-card-two reveal"><div><span>VİLLA PROJESİ</span><h3>Doğayla uyumlu evler</h3><p>Huzuru ve mimariyi bir araya getiren özel çözümler.</p></div></article>
-          <article class="project-card project-card-three reveal"><div><span>TAHHÜT & UYGULAMA</span><h3>Güçlü işçilik</h3><p>Planlamadan teslimata kontrollü ve şeffaf süreç.</p></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="ba-section section-pad" id="donusum">
-      <div class="container">
-        <div class="section-topline reveal">
-          <div class="section-kicker"><span class="kicker-number">04 /</span><span>ÖNCESİ / SONRASI</span></div>
-          <p class="overline">DÖNÜŞÜMÜ GÖZÜNÜZLE GÖRÜN</p>
-        </div>
-        <div class="ba-heading reveal">
-          <h2>Şantiyeden teslimata.<br><em>Aradaki fark.</em></h2>
-          <p>Yakalayıp sürükleyerek projelerimizin yapım öncesindeki ve sonrasındaki halini karşılaştırın.</p>
-        </div>
-        <div class="ba-grid">
-          <figure class="ba-item reveal">
-            <div class="ba-slider" data-ba-slider>
-              <img class="ba-img ba-before-img" src="assets/photos/santiye-3.jpg" alt="Öncesi — kaba yapı aşamasındaki cephe" loading="lazy" decoding="async">
-              <div class="ba-after">
-                <img class="ba-img" src="assets/photos/bina-1.jpg" alt="Sonrası — tamamlanmış modern cephe" loading="lazy" decoding="async">
-              </div>
-              <span class="ba-tag ba-tag-before">ÖNCESİ</span>
-              <span class="ba-tag ba-tag-after">SONRASI</span>
-              <div class="ba-handle">
-                <button class="ba-knob" type="button" role="slider" aria-label="Karşılaştırma konumu" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-                  <span class="ba-arrow" aria-hidden="true">‹</span><span class="ba-arrow" aria-hidden="true">›</span>
-                </button>
+      <section class="about section-pad" id="hakkimizda">
+        <div class="container about-grid">
+          <div class="section-kicker reveal">
+            <span class="kicker-number">01 /</span>
+            <span>HAKKIMIZDA</span>
+          </div>
+          <div class="about-main">
+            <div class="section-heading reveal">
+              <p class="overline">BİZİ BİZ YAPAN DEĞERLER</p>
+              <h2>Bir yapıdan daha fazlası.<br /><em>Bir yaşam fikri.</em></h2>
+            </div>
+            <div class="about-bottom">
+              <p class="about-copy reveal">
+                MİR YAPI İNŞAAT olarak her projeye yalnızca bir yapı ortaya
+                koymak için değil, insanların güvenle yaşayacağı ve geleceğe
+                değer katacak alanlar oluşturmak için yaklaşıyoruz. Planlamadan
+                uygulamaya, her aşamada kaliteyi, işçiliği ve detaylara
+                gösterilen özeni ön planda tutuyoruz.
+              </p>
+              <div
+                class="about-stamp reveal"
+                aria-label="Güvenle inşa ediyoruz"
+              >
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <defs>
+                    <path
+                      id="stamp-circle"
+                      d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"
+                    />
+                  </defs>
+                  <text>
+                    <textPath href="#stamp-circle">
+                      MİR YAPI İNŞAAT • GÜVENLE İNŞA EDİYORUZ •
+                    </textPath>
+                  </text>
+                </svg>
+                <span>MY</span>
               </div>
             </div>
-            <figcaption><strong>Modern Konut Projesi</strong><span>Cephe — kaba yapıdan anahtar teslime</span></figcaption>
-          </figure>
+          </div>
+        </div>
+      </section>
 
-          <figure class="ba-item reveal">
-            <div class="ba-slider" data-ba-slider>
-              <img class="ba-img ba-before-img" src="assets/photos/santye.jpg" alt="Öncesi — yapım aşamasındaki saha" loading="lazy" decoding="async">
-              <div class="ba-after">
-                <img class="ba-img" src="assets/photos/bina-3.jpg" alt="Sonrası — teslim edilen yapı" loading="lazy" decoding="async">
-              </div>
-              <span class="ba-tag ba-tag-before">ÖNCESİ</span>
-              <span class="ba-tag ba-tag-after">SONRASI</span>
-              <div class="ba-handle">
-                <button class="ba-knob" type="button" role="slider" aria-label="Karşılaştırma konumu" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-                  <span class="ba-arrow" aria-hidden="true">‹</span><span class="ba-arrow" aria-hidden="true">›</span>
-                </button>
-              </div>
+      <section class="services section-pad" id="hizmetler">
+        <div class="container">
+          <div class="section-topline reveal">
+            <div class="section-kicker">
+              <span class="kicker-number">02 /</span><span>HİZMETLERİMİZ</span>
             </div>
-            <figcaption><strong>Konut & Villa Projesi</strong><span>Saha — yapım aşamasından teslimata</span></figcaption>
-          </figure>
-        </div>
-        <p class="ba-hint reveal"><span class="ba-hint-dot"></span> Görselleri yatay olarak sürükleyerek karşılaştırabilirsiniz.</p>
-      </div>
-    </section>
+            <p class="overline">FİKİRDEN GERÇEĞE, HER AŞAMADA</p>
+          </div>
+          <div class="services-heading reveal">
+            <h2>Doğru planlama.<br /><em>Güçlü uygulama.</em></h2>
+            <p>
+              İhtiyaca uygun çözümleri, teknik uzmanlık ve özenli işçilikle
+              hayata geçiriyoruz.
+            </p>
+          </div>
 
-    <section class="statement" id="yaklasim">
-      <div class="statement-image" role="img" aria-label="Modern mimari cephe detayı"></div>
-      <div class="statement-overlay"></div>
-      <div class="container statement-content">
-        <div class="section-kicker reveal"><span class="kicker-number">05 /</span><span>YAKLAŞIMIMIZ</span></div>
-        <p class="statement-quote reveal">“İyi bir yapı, yalnızca bugün için değil; <em>yarınlar için de</em> güven vermelidir.”</p>
-        <div class="statement-foot reveal"><span class="statement-line"></span><span>MİR YAPI İNŞAAT FELSEFESİ</span></div>
-      </div>
-      <div class="statement-vertical" aria-hidden="true">GÜVENLE İNŞA EDEDİLDİ — KALICI OLMAK ÜZERE</div>
-    </section>
+          <div class="service-grid">
+            <article class="service-card service-card-photo reveal">
+              <div class="service-card-top">
+                <span>01</span><span class="service-icon">↗</span>
+              </div>
+              <div
+                class="service-art art-plan"
+                role="img"
+                aria-label="Modern konut cephesi"
+              ></div>
+              <h3>Proje & Planlama</h3>
+              <p>
+                İhtiyaçları doğru analiz eden, işlevsellik ve estetiği bir araya
+                getiren proje süreçleri.
+              </p>
+            </article>
 
-    <section class="process section-pad">
-      <div class="container">
-        <div class="section-topline reveal">
-          <div class="section-kicker"><span class="kicker-number">06 /</span><span>ÇALIŞMA SÜRECİ</span></div>
-          <p class="overline">ŞEFFAF, PLANLI, ÖZENLİ</p>
-        </div>
-        <div class="process-intro reveal">
-          <h2>Her adımda<br><em>aynı özen.</em></h2>
-          <p>Başlangıçtan teslim aşamasına kadar süreci birlikte planlıyor, her adımı kontrollü ve şeffaf biçimde yürütüyoruz.</p>
-        </div>
-        <div class="process-list">
-          <div class="process-item reveal"><span class="process-no">01</span><div><h3>Dinliyoruz</h3><p>Beklentilerinizi, ihtiyaçlarınızı ve önceliklerinizi anlıyoruz.</p></div><span class="process-arrow">↗</span></div>
-          <div class="process-item reveal"><span class="process-no">02</span><div><h3>Planlıyoruz</h3><p>Doğru çözümü, kaynakları ve uygulama adımlarını belirliyoruz.</p></div><span class="process-arrow">↗</span></div>
-          <div class="process-item reveal"><span class="process-no">03</span><div><h3>Hayata geçiriyoruz</h3><p>Kalite ve işçilik standartlarını gözeterek uygulamaya geçiyoruz.</p></div><span class="process-arrow">↗</span></div>
-          <div class="process-item reveal"><span class="process-no">04</span><div><h3>Güvenle teslim ediyoruz</h3><p>Son kontrolleri tamamlıyor, ortaya çıkan değeri sizinle buluşturuyoruz.</p></div><span class="process-arrow">↗</span></div>
-        </div>
-      </div>
-    </section>
+            <article class="service-card service-card-photo reveal">
+              <div class="service-card-top">
+                <span>02</span><span class="service-icon">↗</span>
+              </div>
+              <div
+                class="service-art art-build"
+                role="img"
+                aria-label="Betonarme uygulama"
+              ></div>
+              <h3>İnşaat & Taahhüt</h3>
+              <p>
+                İş programına, teknik gerekliliklere ve kalite standartlarına
+                bağlı yapım uygulamaları.
+              </p>
+            </article>
 
-    <section class="contact-section section-pad" id="iletisim">
-      <div class="container contact-layout">
-        <div class="contact-info">
-          <div class="section-kicker reveal"><span class="kicker-number">07 /</span><span>İLETİŞİM</span></div>
-          <p class="overline reveal">PROJENİZİ KONUŞALIM</p>
-          <h2 class="reveal">Birlikte<br><em>başlayalım.</em></h2>
-          <p class="contact-description reveal">Aklınızdaki projeyi, ihtiyaçlarınızı veya merak ettiklerinizi bize anlatın. Sizinle tanışmayı bekliyoruz.</p>
-          <a class="contact-email reveal" href="mailto:info@miryapinsaat.com" data-email-link>
-            <span class="contact-email-label">E-POSTA</span>
-            <strong data-email-text>info@miryapinsaat.com</strong><span class="email-arrow">↗</span>
-          </a>
-          <a class="contact-phone reveal" href="tel:+905541286928"><span class="contact-email-label">TELEFON — CUMA SAYIN</span><strong>+90 554 128 69 28</strong><span class="email-arrow">↗</span></a>
-          <div class="contact-note reveal"><span class="note-dot"></span> Mesajınızı iletin, size dönüş yapalım.</div>
+            <article class="service-card service-card-photo reveal">
+              <div class="service-card-top">
+                <span>03</span><span class="service-icon">↗</span>
+              </div>
+              <div
+                class="service-art art-renew"
+                role="img"
+                aria-label="Yenilenmiş yaşam alanı"
+              ></div>
+              <h3>Tadilat & Yenileme</h3>
+              <p>
+                Mevcut alanlara yeni bir soluk kazandıran, detay odaklı yenileme
+                ve iyileştirme çalışmaları.
+              </p>
+            </article>
+          </div>
         </div>
+      </section>
 
-        <div class="contact-form-wrap reveal">
-          <div class="form-heading"><span>İLETİŞİM FORMU</span><span class="form-index">MY — 2026</span></div>
-          <form id="contact-form" action="contact.php" method="post" novalidate>
-            <div class="form-row">
-              <label class="field"><span>Adınız Soyadınız *</span><input type="text" name="name" autocomplete="name" placeholder="Adınız Soyadınız" minlength="2" maxlength="80" required></label>
-              <label class="field"><span>Telefon Numaranız *</span><input type="tel" name="phone" autocomplete="tel" placeholder="+90 5__ ___ __ __" maxlength="25" required></label>
+      <section class="projects section-pad" id="projeler">
+        <div class="container">
+          <div class="section-topline reveal">
+            <div class="section-kicker">
+              <span class="kicker-number">03 /</span><span>PROJELERİMİZ</span>
             </div>
-            <label class="field"><span>Mesajınız *</span><textarea name="message" rows="5" minlength="10" maxlength="4000" placeholder="Projenizden biraz bahsedin..." required></textarea></label>
+            <p class="overline">HAYATA DEĞER KATAN İMZALAR</p>
+          </div>
+          <div class="projects-heading reveal">
+            <h2>Bugünün hayalleri.<br /><em>Yarının yapıları.</em></h2>
+            <p>
+              Modern konutlardan anahtar teslimi yaşam alanlarına kadar, her
+              projede aynı özeni ve sağlamlık anlayışını taşıyoruz.
+            </p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card project-card-one reveal">
+              <div>
+                <span>KONUT PROJESİ</span>
+                <h3>Modern yaşam alanları</h3>
+                <p>Estetik cepheler, ferah planlar ve güvenli yaşam.</p>
+              </div>
+            </article>
+            <article class="project-card project-card-two reveal">
+              <div>
+                <span>VİLLA PROJESİ</span>
+                <h3>Doğayla uyumlu evler</h3>
+                <p>Huzuru ve mimariyi bir araya getiren özel çözümler.</p>
+              </div>
+            </article>
+            <article class="project-card project-card-three reveal">
+              <div>
+                <span>TAHHÜT & UYGULAMA</span>
+                <h3>Güçlü işçilik</h3>
+                <p>Planlamadan teslimata kontrollü ve şeffaf süreç.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
 
-            <div class="form-trap" aria-hidden="true"><label>Bu alanı boş bırakın <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-            <input type="hidden" name="form_started_at" id="form-started-at">
-            <button class="button button-gold submit-button" type="submit"><span class="submit-label">MESAJI GÖNDER</span><span class="button-arrow">↗</span></button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-            <p class="form-privacy">* Zorunlu alanlar. Bilgileriniz yalnızca talebinize dönüş yapmak için kullanılır.</p>
-          </form>
+      <section class="ba-section section-pad" id="donusum">
+        <div class="container">
+          <div class="section-topline reveal">
+            <div class="section-kicker">
+              <span class="kicker-number">04 /</span
+              ><span>ÖNCESİ / SONRASI</span>
+            </div>
+            <p class="overline">DÖNÜŞÜMÜ GÖZÜNÜZLE GÖRÜN</p>
+          </div>
+          <div class="ba-heading reveal">
+            <h2>Şantiyeden teslimata.<br /><em>Aradaki fark.</em></h2>
+            <p>
+              Yakalayıp sürükleyerek projelerimizin yapım öncesindeki ve
+              sonrasındaki halini karşılaştırın.
+            </p>
+          </div>
+          <div class="ba-grid">
+            <figure class="ba-item reveal">
+              <div class="ba-slider" data-ba-slider>
+                <img
+                  class="ba-img ba-before-img"
+                  src="assets/photos/apt-before-day.jpg"
+                  alt="Öncesi — betonarme kaba yapı, iskele ve vinç ile apartman şantiyesi"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="ba-after">
+                  <img
+                    class="ba-img"
+                    src="assets/photos/apt-after-day.jpg"
+                    alt="Sonrası — kiremit çatılı, balkonlu tamamlanmış apartman"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="ba-tag ba-tag-before">ÖNCESİ</span>
+                <span class="ba-tag ba-tag-after">SONRASI</span>
+                <div class="ba-handle">
+                  <button
+                    class="ba-knob"
+                    type="button"
+                    role="slider"
+                    aria-label="Karşılaştırma konumu"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="50"
+                  >
+                    <span class="ba-arrow" aria-hidden="true">‹</span
+                    ><span class="ba-arrow" aria-hidden="true">›</span>
+                  </button>
+                </div>
+              </div>
+              <figcaption>
+                <strong>Modern Konut Projesi</strong
+                ><span>Cephe — kaba yapıdan anahtar teslime</span>
+              </figcaption>
+            </figure>
+
+            <figure class="ba-item reveal">
+              <div class="ba-slider" data-ba-slider>
+                <img
+                  class="ba-img ba-before-img"
+                  src="assets/photos/villa-before-day.jpg"
+                  alt="Öncesi — betonarme karkas aşamasındaki villa şantiyesi"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="ba-after">
+                  <img
+                    class="ba-img"
+                    src="assets/photos/villa-after-day.jpg"
+                    alt="Sonrası — havuzlu, taş kaplamalı, kiremit çatılı villa"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="ba-tag ba-tag-before">ÖNCESİ</span>
+                <span class="ba-tag ba-tag-after">SONRASI</span>
+                <div class="ba-handle">
+                  <button
+                    class="ba-knob"
+                    type="button"
+                    role="slider"
+                    aria-label="Karşılaştırma konumu"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="50"
+                  >
+                    <span class="ba-arrow" aria-hidden="true">‹</span
+                    ><span class="ba-arrow" aria-hidden="true">›</span>
+                  </button>
+                </div>
+              </div>
+              <figcaption>
+                <strong>Konut & Villa Projesi</strong
+                ><span>Saha — yapım aşamasından teslimata</span>
+              </figcaption>
+            </figure>
+          </div>
+          <p class="ba-hint reveal">
+            <span class="ba-hint-dot"></span> Görselleri yatay olarak
+            sürükleyerek karşılaştırabilirsiniz.
+          </p>
+        </div>
+      </section>
+
+      <section class="statement" id="yaklasim">
+        <div
+          class="statement-image"
+          role="img"
+          aria-label="Modern mimari cephe detayı"
+        ></div>
+        <div class="statement-overlay"></div>
+        <div class="container statement-content">
+          <div class="section-kicker reveal">
+            <span class="kicker-number">05 /</span><span>YAKLAŞIMIMIZ</span>
+          </div>
+          <p class="statement-quote reveal">
+            “İyi bir yapı, yalnızca bugün için değil;
+            <em>yarınlar için de</em> güven vermelidir.”
+          </p>
+          <div class="statement-foot reveal">
+            <span class="statement-line"></span
+            ><span>MİR YAPI İNŞAAT FELSEFESİ</span>
+          </div>
+        </div>
+        <div class="statement-vertical" aria-hidden="true">
+          GÜVENLE İNŞA EDEDİLDİ — KALICI OLMAK ÜZERE
+        </div>
+      </section>
+
+      <section class="process section-pad">
+        <div class="container">
+          <div class="section-topline reveal">
+            <div class="section-kicker">
+              <span class="kicker-number">06 /</span><span>ÇALIŞMA SÜRECİ</span>
+            </div>
+            <p class="overline">ŞEFFAF, PLANLI, ÖZENLİ</p>
+          </div>
+          <div class="process-intro reveal">
+            <h2>Her adımda<br /><em>aynı özen.</em></h2>
+            <p>
+              Başlangıçtan teslim aşamasına kadar süreci birlikte planlıyor, her
+              adımı kontrollü ve şeffaf biçimde yürütüyoruz.
+            </p>
+          </div>
+          <div class="process-list">
+            <div class="process-item reveal">
+              <span class="process-no">01</span>
+              <div>
+                <h3>Dinliyoruz</h3>
+                <p>
+                  Beklentilerinizi, ihtiyaçlarınızı ve önceliklerinizi
+                  anlıyoruz.
+                </p>
+              </div>
+              <img
+                class="process-art"
+                src="assets/photos/adim-dinliyoruz.svg"
+                alt="Müşteriyle toplantı: ihtiyaçları dinleme"
+                width="480"
+                height="320"
+                loading="lazy"
+                decoding="async"
+              /><span class="process-arrow">↗</span>
+            </div>
+            <div class="process-item reveal">
+              <span class="process-no">02</span>
+              <div>
+                <h3>Planlıyoruz</h3>
+                <p>
+                  Doğru çözümü, kaynakları ve uygulama adımlarını belirliyoruz.
+                </p>
+              </div>
+              <img
+                class="process-art"
+                src="assets/photos/adim-planliyoruz.svg"
+                alt="Mimari proje ve kat planı çizimi"
+                width="480"
+                height="320"
+                loading="lazy"
+                decoding="async"
+              /><span class="process-arrow">↗</span>
+            </div>
+            <div class="process-item reveal">
+              <span class="process-no">03</span>
+              <div>
+                <h3>Hayata geçiriyoruz</h3>
+                <p>
+                  Kalite ve işçilik standartlarını gözeterek uygulamaya
+                  geçiyoruz.
+                </p>
+              </div>
+              <img
+                class="process-art"
+                src="assets/photos/adim-hayata-geciriyoruz.svg"
+                alt="Vinç ve betonarme karkas ile uygulama"
+                width="480"
+                height="320"
+                loading="lazy"
+                decoding="async"
+              /><span class="process-arrow">↗</span>
+            </div>
+            <div class="process-item reveal">
+              <span class="process-no">04</span>
+              <div>
+                <h3>Güvenle teslim ediyoruz</h3>
+                <p>
+                  Son kontrolleri tamamlıyor, ortaya çıkan değeri sizinle
+                  buluşturuyoruz.
+                </p>
+              </div>
+              <img
+                class="process-art"
+                src="assets/photos/adim-teslim.svg"
+                alt="Anahtar teslimi tamamlanmış konut"
+                width="480"
+                height="320"
+                loading="lazy"
+                decoding="async"
+              /><span class="process-arrow">↗</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section-pad" id="iletisim">
+        <div class="container contact-layout">
+          <div class="contact-info">
+            <div class="section-kicker reveal">
+              <span class="kicker-number">07 /</span><span>İLETİŞİM</span>
+            </div>
+            <p class="overline reveal">PROJENİZİ KONUŞALIM</p>
+            <h2 class="reveal">Birlikte<br /><em>başlayalım.</em></h2>
+            <p class="contact-description reveal">
+              Aklınızdaki projeyi, ihtiyaçlarınızı veya merak ettiklerinizi bize
+              anlatın. Sizinle tanışmayı bekliyoruz.
+            </p>
+            <a
+              class="contact-email reveal"
+              href="mailto:info@miryapinsaat.com"
+              data-email-link
+            >
+              <span class="contact-email-label">E-POSTA</span>
+              <strong data-email-text>info@miryapinsaat.com</strong
+              ><span class="email-arrow">↗</span>
+            </a>
+            <a class="contact-phone reveal" href="tel:+905541286928"
+              ><span class="contact-email-label">TELEFON — CUMA SAYIN</span
+              ><strong>+90 554 128 69 28</strong
+              ><span class="email-arrow">↗</span></a
+            >
+            <div class="contact-note reveal">
+              <span class="note-dot"></span> Mesajınızı iletin, size dönüş
+              yapalım.
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <div class="form-heading">
+              <span>İLETİŞİM FORMU</span
+              ><span class="form-index">MY — 2026</span>
+            </div>
+            <form
+              id="contact-form"
+              action="contact.php"
+              method="post"
+              novalidate
+            >
+              <div class="form-row">
+                <label class="field"
+                  ><span>Adınız Soyadınız *</span
+                  ><input
+                    type="text"
+                    name="name"
+                    autocomplete="name"
+                    placeholder="Adınız Soyadınız"
+                    minlength="2"
+                    maxlength="80"
+                    required
+                /></label>
+                <label class="field"
+                  ><span>Telefon Numaranız *</span
+                  ><input
+                    type="tel"
+                    name="phone"
+                    autocomplete="tel"
+                    placeholder="+90 5__ ___ __ __"
+                    maxlength="25"
+                    required
+                /></label>
+              </div>
+              <label class="field"
+                ><span>Mesajınız *</span
+                ><textarea
+                  name="message"
+                  rows="5"
+                  minlength="10"
+                  maxlength="4000"
+                  placeholder="Projenizden biraz bahsedin..."
+                  required
+                ></textarea>
+              </label>
+
+              <div class="form-trap" aria-hidden="true">
+                <label
+                  >Bu alanı boş bırakın
+                  <input
+                    type="text"
+                    name="website"
+                    tabindex="-1"
+                    autocomplete="off"
+                /></label>
+              </div>
+              <input
+                type="hidden"
+                name="form_started_at"
+                id="form-started-at"
+              />
+              <button class="button button-gold submit-button" type="submit">
+                <span class="submit-label">MESAJI GÖNDER</span
+                ><span class="button-arrow">↗</span>
+              </button>
+              <p
+                class="form-status"
+                id="form-status"
+                role="status"
+                aria-live="polite"
+              ></p>
+              <p class="form-privacy">
+                * Zorunlu alanlar. Bilgileriniz yalnızca talebinize dönüş yapmak
+                için kullanılır.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-band">
+        <div class="container closing-inner">
+          <span>GÜVENLE BAŞLAR, DEĞERLE YÜKSELİR.</span>
+          <a href="#top" aria-label="Sayfanın başına dön">↑</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a
+          class="brand footer-brand"
+          href="#top"
+          aria-label="Mir Yapı İnşaat ana sayfa"
+        >
+          <img
+            class="brand-mark"
+            src="assets/logo-mark.png"
+            alt=""
+            width="52"
+            height="52"
+          />
+          <span class="brand-copy"
+            ><strong>MİR YAPI</strong><small>İNŞAAT</small></span
+          >
+        </a>
+        <p>Sağlam temeller, güçlü yarınlar.</p>
+        <div class="footer-links">
+          <a href="#hakkimizda">Hakkımızda</a><a href="#hizmetler">Hizmetler</a
+          ><a href="#donusum">Dönüşümler</a><a href="#iletisim">İletişim</a>
         </div>
       </div>
-    </section>
-
-    <section class="closing-band">
-      <div class="container closing-inner">
-        <span>GÜVENLE BAŞLAR, DEĞERLE YÜKSELİR.</span>
-        <a href="#top" aria-label="Sayfanın başına dön">↑</a>
+      <div class="container footer-bottom">
+        <span
+          >© <span id="current-year">2026</span> MİR YAPI İNŞAAT. TÜM HAKLARI
+          SAKLIDIR.</span
+        >
       </div>
-    </section>
-  </main>
+    </footer>
 
-  <footer class="site-footer">
-    <div class="container footer-main">
-      <a class="brand footer-brand" href="#top" aria-label="Mir Yapı İnşaat ana sayfa">
-        <img class="brand-mark" src="assets/logo-mark.png" alt="" width="52" height="52">
-        <span class="brand-copy"><strong>MİR YAPI</strong><small>İNŞAAT</small></span>
+    <div class="floating-actions" aria-label="Hızlı iletişim">
+      <a
+        class="floating-action floating-whatsapp"
+        href="https://wa.me/905541286928?text=Merhaba%20Mir%20Yap%C4%B1%20%C4%B0n%C5%9Faat%2C%20projem%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="WhatsApp ile iletişim"
+      >
+        <span class="floating-tooltip">WhatsApp ile iletişim</span
+        ><svg class="floating-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.23-.64.08-.3-.15-1.26-.46-2.39-1.48-.89-.79-1.48-1.76-1.65-2.06-.18-.3-.02-.46.13-.61l.45-.52c.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35ZM12.05 22a9.9 9.9 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37A9.86 9.86 0 0 1 2.17 12c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9A9.83 9.83 0 0 1 21.94 12c0 5.45-4.44 9.89-9.89 9.89Z"
+          />
+        </svg>
       </a>
-      <p>Sağlam temeller, güçlü yarınlar.</p>
-      <div class="footer-links"><a href="#hakkimizda">Hakkımızda</a><a href="#hizmetler">Hizmetler</a><a href="#donusum">Dönüşümler</a><a href="#iletisim">İletişim</a></div>
+      <a
+        class="floating-action floating-phone"
+        href="tel:+905541286928"
+        aria-label="Hemen ara"
+      >
+        <span class="floating-tooltip">Hemen Ara</span
+        ><svg class="floating-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92Z"
+          />
+        </svg>
+      </a>
     </div>
-    <div class="container footer-bottom">
-      <span>© <span id="current-year">2026</span> MİR YAPI İNŞAAT. TÜM HAKLARI SAKLIDIR.</span>
-      <span>ÖZENLE TASARLANDI <b>✳</b></span>
+
+    <div class="swal" id="swal" hidden>
+      <div
+        class="swal-card"
+        role="alertdialog"
+        aria-modal="true"
+        aria-labelledby="swal-title"
+      >
+        <div class="swal-icon" id="swal-icon" aria-hidden="true"></div>
+        <h3 id="swal-title"></h3>
+        <p id="swal-text"></p>
+        <button class="button button-gold swal-ok" id="swal-ok" type="button">
+          Tamam
+        </button>
+      </div>
     </div>
-  </footer>
 
-  <div class="floating-actions" aria-label="Hızlı iletişim">
-    <a class="floating-action floating-whatsapp" href="https://wa.me/905541286928?text=Merhaba%20Mir%20Yap%C4%B1%20%C4%B0n%C5%9Faat%2C%20projem%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ile iletişim">
-      <span class="floating-tooltip">WhatsApp ile iletişim</span><svg class="floating-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.23-.64.08-.3-.15-1.26-.46-2.39-1.48-.89-.79-1.48-1.76-1.65-2.06-.18-.3-.02-.46.13-.61l.45-.52c.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35ZM12.05 22a9.9 9.9 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37A9.86 9.86 0 0 1 2.17 12c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9A9.83 9.83 0 0 1 21.94 12c0 5.45-4.44 9.89-9.89 9.89Z"/></svg>
-    </a>
-    <a class="floating-action floating-phone" href="tel:+905541286928" aria-label="Hemen ara">
-      <span class="floating-tooltip">Hemen Ara</span><svg class="floating-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92Z"/></svg>
-    </a>
-  </div>
-
-  <div class="swal" id="swal" hidden>
-    <div class="swal-card" role="alertdialog" aria-modal="true" aria-labelledby="swal-title">
-      <div class="swal-icon" id="swal-icon" aria-hidden="true"></div>
-      <h3 id="swal-title"></h3>
-      <p id="swal-text"></p>
-      <button class="button button-gold swal-ok" id="swal-ok" type="button">Tamam</button>
-    </div>
-  </div>
-
-  <script src="script.js" defer></script>
-</body>
+    <script src="script.js" defer></script>
+  </body>
 </html>

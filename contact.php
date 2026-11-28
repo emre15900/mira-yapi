@@ -1,6 +1,11 @@
 <?php
 declare(strict_types=1);
 
+// Never print PHP warnings into the JSON response (they would break the form).
+ini_set('display_errors', '0');
+error_reporting(E_ALL);
+date_default_timezone_set('Europe/Istanbul');
+
 header('Content-Type: application/json; charset=utf-8');
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
@@ -10,7 +15,7 @@ function text_length(string $value): int {
     return $count === false ? strlen($value) : $count;
 }
 
-function respond(int $status, bool $success, string $message): never {
+function respond(int $status, bool $success, string $message) {  // no `never` type: works on PHP 7.4+
     http_response_code($status);
     echo json_encode(
         ['success' => $success, 'message' => $message],
@@ -24,8 +29,14 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     respond(405, false, 'Bu adres yalnızca iletişim formu gönderimlerini kabul eder.');
 }
 
+if (!is_file(__DIR__ . '/config.php')) {
+    respond(500, false, 'config.php dosyası sunucuda bulunamadı. Lütfen dosyayı contact.php ile aynı klasöre yükleyin.');
+}
 require_once __DIR__ . '/config.php';
 
+if (!defined('MIRYAPI_TO_EMAIL') || !defined('MIRYAPI_FROM_EMAIL') || !defined('MIRYAPI_BRAND_NAME')) {
+    respond(500, false, 'İletişim e-posta ayarları eksik (config.php).');
+}
 if (!filter_var(MIRYAPI_TO_EMAIL, FILTER_VALIDATE_EMAIL) ||
     !filter_var(MIRYAPI_FROM_EMAIL, FILTER_VALIDATE_EMAIL)) {
     respond(500, false, 'İletişim e-posta ayarları henüz yapılandırılmamış. Lütfen site yöneticisiyle iletişime geçin.');
@@ -39,7 +50,9 @@ if ($honeypot !== '') {
 
 // Reject messages submitted unrealistically quickly.
 $startedAt = filter_var($_POST['form_started_at'] ?? null, FILTER_VALIDATE_INT);
-if ($startedAt !== false && $startedAt !== null && (time() - $startedAt) < 2) {
+$elapsed = ($startedAt !== false && $startedAt !== null) ? time() - $startedAt : null;
+// Only trust plausible values: a visitor's clock can differ from the server's.
+if ($elapsed !== null && $elapsed >= 0 && $elapsed < 2) {
     respond(429, false, 'Lütfen formu kontrol ederek tekrar gönderin.');
 }
 
@@ -79,7 +92,9 @@ if (!in_array($subject, $allowedSubjects, true)) {
 }
 
 // Keep a small per-session send limit to discourage repeated automated requests.
-session_start();
+if (session_status() === PHP_SESSION_NONE) {
+    @session_start();
+}
 $now = time();
 $recent = $_SESSION['miryapi_contact_times'] ?? [];
 $recent = array_values(array_filter($recent, static fn($stamp) => is_int($stamp) && ($now - $stamp) < 600));
@@ -88,7 +103,9 @@ if (count($recent) >= 4) {
 }
 $recent[] = $now;
 $_SESSION['miryapi_contact_times'] = $recent;
-session_write_close();
+if (session_status() === PHP_SESSION_ACTIVE) {
+    session_write_close();
+}
 
 $encodedSubject = '=?UTF-8?B?' . base64_encode('Web sitesi iletişim formu — ' . $subject) . '?=';
 $body = "MİR YAPI İNŞAAT web sitesi üzerinden yeni bir mesaj alındı.\n\n"
@@ -102,14 +119,21 @@ $body = "MİR YAPI İNŞAAT web sitesi üzerinden yeni bir mesaj alındı.\n\n"
 $headers = [
     'MIME-Version: 1.0',
     'Content-Type: text/plain; charset=UTF-8',
+    'Content-Transfer-Encoding: 8bit',
     'From: =?UTF-8?B?' . base64_encode(MIRYAPI_BRAND_NAME) . '?= <' . MIRYAPI_FROM_EMAIL . '>',
     'Reply-To: ' . ($email !== '' ? $email : MIRYAPI_FROM_EMAIL),
     'X-Mailer: PHP/' . PHP_VERSION
 ];
 
-$sent = @mail(MIRYAPI_TO_EMAIL, $encodedSubject, $body, implode("\r\n", $headers));
+$headerString = implode("\r\n", $headers);
+// -f sets the envelope sender: many hosts (cPanel/Plesk) only deliver or avoid spam folders when it matches the domain.
+$sent = @mail(MIRYAPI_TO_EMAIL, $encodedSubject, $body, $headerString, '-f' . MIRYAPI_FROM_EMAIL);
+if (!$sent) {
+    $sent = @mail(MIRYAPI_TO_EMAIL, $encodedSubject, $body, $headerString);
+}
 
 if (!$sent) {
+    error_log('[miryapi contact] mail() returned false for message from ' . $name);
     respond(500, false, 'Sunucu e-posta gönderimini tamamlayamadı. Hosting sağlayıcınızın PHP mail ayarlarını kontrol edin.');
 }
 

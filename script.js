@@ -14,29 +14,114 @@
   // Mobile navigation.
   const menuButton = select(".menu-toggle");
   const nav = select(".main-nav");
-  const closeMenu = () => {
-    menuButton?.setAttribute("aria-expanded", "false");
-    menuButton?.setAttribute("aria-label", "Menüyü aç");
-    nav?.classList.remove("is-open");
-    document.body.classList.remove("menu-open");
+  const backdrop = select(".nav-backdrop");
+  const syncMenu = (open) => {
+    menuButton?.setAttribute("aria-expanded", String(open));
+    menuButton?.setAttribute("aria-label", open ? "Menüyü kapat" : "Menüyü aç");
+    nav?.classList.toggle("is-open", open);
+    backdrop?.classList.toggle("is-visible", open);
+    document.body.classList.toggle("menu-open", open);
   };
+  const closeMenu = () => syncMenu(false);
 
   menuButton?.addEventListener("click", () => {
-    const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-    menuButton.setAttribute("aria-expanded", String(!isOpen));
-    menuButton.setAttribute("aria-label", isOpen ? "Menüyü aç" : "Menüyü kapat");
-    nav?.classList.toggle("is-open", !isOpen);
-    document.body.classList.toggle("menu-open", !isOpen);
+    syncMenu(menuButton.getAttribute("aria-expanded") !== "true");
   });
 
   selectAll(".main-nav a").forEach(link => link.addEventListener("click", closeMenu));
   document.addEventListener("keydown", event => {
     if (event.key === "Escape") closeMenu();
   });
+  backdrop?.addEventListener("click", closeMenu);
   document.addEventListener("click", event => {
     if (nav?.classList.contains("is-open") &&
         !nav.contains(event.target) &&
         !menuButton?.contains(event.target)) closeMenu();
+  });
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 720) closeMenu();
+  });
+
+  // Highlight the menu item for the section currently on screen.
+  const navLinks = selectAll(".main-nav a[href^='#']");
+  const sectionById = new Map();
+  navLinks.forEach(link => {
+    const id = link.getAttribute("href").slice(1);
+    const section = document.getElementById(id);
+    if (section) sectionById.set(section, link);
+  });
+  const navSections = [...sectionById.keys()];
+  if (navSections.length && "IntersectionObserver" in window) {
+    const navObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const activeLink = sectionById.get(entry.target);
+        if (!activeLink) return;
+        navLinks.forEach(link => link.classList.toggle("is-active", link === activeLink));
+      });
+    }, { rootMargin: "-40% 0px -55% 0px" });
+    navSections.forEach(section => navObserver.observe(section));
+  }
+
+  // Before / After comparison sliders.
+  const baSliders = selectAll("[data-ba-slider]");
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  baSliders.forEach(slider => {
+    const after = select(".ba-after", slider);
+    const handle = select(".ba-handle", slider);
+    const knob = select(".ba-knob", slider);
+    if (!after || !handle) return;
+    let dragging = false;
+    let sliderRect = null;
+
+    const setPos = (percent) => {
+      const pos = clamp(percent, 0, 100);
+      after.style.clipPath = `inset(0 ${100 - pos}% 0 0)`;
+      handle.style.left = `${pos}%`;
+      if (knob) knob.setAttribute("aria-valuenow", String(Math.round(pos)));
+    };
+    const posFromEvent = (clientX) => {
+      if (!sliderRect) sliderRect = slider.getBoundingClientRect();
+      return sliderRect.width ? ((clientX - sliderRect.left) / sliderRect.width) * 100 : 50;
+    };
+
+    setPos(50);
+    slider.classList.add("is-set");
+
+    const start = (event) => {
+      dragging = true;
+      sliderRect = slider.getBoundingClientRect();
+      slider.classList.add("is-dragging");
+      if (event.pointerType !== "mouse" || event.isPrimary) setPos(posFromEvent(event.clientX));
+      try { event.target.setPointerCapture?.(event.pointerId); } catch { /* not critical */ }
+    };
+    const move = (event) => {
+      if (!dragging) return;
+      event.preventDefault();
+      setPos(posFromEvent(event.clientX));
+    };
+    const end = () => {
+      dragging = false;
+      slider.classList.remove("is-dragging");
+      sliderRect = null;
+    };
+
+    slider.addEventListener("pointerdown", start);
+    window.addEventListener("pointermove", move, { passive: false });
+    window.addEventListener("pointerup", end);
+    window.addEventListener("pointercancel", end);
+
+    knob?.addEventListener("keydown", event => {
+      const current = Number(knob.getAttribute("aria-valuenow")) || 50;
+      let next = null;
+      if (event.key === "ArrowLeft") next = current - 5;
+      else if (event.key === "ArrowRight") next = current + 5;
+      else if (event.key === "Home") next = 0;
+      else if (event.key === "End") next = 100;
+      if (next === null) return;
+      event.preventDefault();
+      setPos(next);
+    });
   });
 
   const header = select(".site-header");
